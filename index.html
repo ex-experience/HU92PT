@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#090b0f">
+  <meta name="description" content="HU92PT — PS4 firmware research and compatibility status for firmware 14.04.">
+  <title>HU92PT // PS4 14.04 Research Host</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <a class="brand" href="./" aria-label="HU92PT home"><span class="mark">H</span><span>HU92PT<span class="muted"> / SYSTEMS</span></span></a>
+      <div class="topmeta"><span class="live-dot"></span> RESEARCH TRACK <span class="sep">/</span> PS4</div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="eyebrow">INDEPENDENT FIRMWARE RESEARCH <span>·</span> SIGNATURE HU92PT</div>
+        <h1>14.04 <em>RESEARCH HOST</em></h1>
+        <p class="lede">واجهة تحقق وتوافق مخصصة لـPlayStation 4 Firmware 14.04. لا تنفّذ أي استغلال أو Payload ما لم تتوفر سلسلة عامة قابلة للتحقق.</p>
+        <div class="status-banner" role="status">
+          <span class="status-icon">!</span>
+          <div><strong>14.04 — PUBLIC ACTIVATION UNAVAILABLE</strong><small>لا توجد حتى تاريخ 5 ديسمبر 2026 سلسلة عامة منشورة ومثبتة لتفعيل GoldHEN على هذا الإصدار.</small></div>
+        </div>
+      </section>
+
+      <section class="grid">
+        <article class="panel firmware-panel">
+          <div class="panel-head"><span>01 / CONSOLE IDENTIFICATION</span><span class="tag">LOCAL ONLY</span></div>
+          <div class="firmware-readout">
+            <div><small>DETECTED FIRMWARE</small><strong id="firmware">غير مكتشف</strong></div>
+            <div class="device-chip" id="device-state">بانتظار المتصفح</div>
+          </div>
+          <p class="hint" id="device-note">افتح هذه الصفحة من متصفح PS4 لقراءة رقم النظام من User-Agent. لا يتم إرسال معلومات الجهاز إلى أي خادم.</p>
+          <button class="secondary" id="refresh" type="button">إعادة فحص الجهاز <span>↻</span></button>
+        </article>
+
+        <article class="panel launch-panel">
+          <div class="panel-head"><span>02 / ACTIVATION GATE</span><span class="tag tag-warn">LOCKED</span></div>
+          <div class="lock-symbol" aria-hidden="true">⌑</div>
+          <h2>HU92PT / 14.04</h2>
+          <p>مشغل التفعيل مقفل عمداً. لا يحتوي هذا الإصدار على Kernel exploit أو GoldHEN payload متحقق منه لـ14.04.</p>
+          <button class="launch" type="button" disabled aria-disabled="true">التفعيل غير متاح علناً</button>
+          <small class="fineprint">لن يتم تشغيل ملفات 14.00 أو 14.02 على 14.04 بالتخمين أو بتغيير رقم Firmware.</small>
+        </article>
+      </section>
+
+      <section class="panel matrix-panel">
+        <div class="panel-head"><span>03 / VERIFIED COMPATIBILITY</span><span class="tag">EVIDENCE-BASED</span></div>
+        <div class="matrix-row"><span>Public browser + kernel chain</span><strong class="ok">≤ 14.02</strong></div>
+        <div class="matrix-row"><span>14.04 private demonstration</span><strong class="warn">Reported / private</strong></div>
+        <div class="matrix-row"><span>Public reproducible 14.04 chain</span><strong class="bad">Not available</strong></div>
+        <div class="matrix-row"><span>GoldHEN 14.04 end-to-end validation</span><strong class="bad">Not verified</strong></div>
+        <p class="matrix-note">الدليل المرئي أو ملف باسم hen1404.bin لا يكفي وحده. معيار الاعتماد هو إعادة تنفيذ السلسلة على جهاز 14.04 فعلياً، ثم التحقق من صلاحيات النواة وتحميل GoldHEN واستقرار الخدمات.</p>
+      </section>
+
+      <section class="evidence">
+        <div class="section-title"><span>04 / SOURCE REGISTER</span><span class="muted">PUBLIC REFERENCES</span></div>
+        <a class="source" href="https://gridvids.com/modded-warfare/ps5-jailbreak-news-14-23-jailbreak-update-ps4-14-04-jailbroken-wobkot-ps4-kstuff-ng-1-03-more" target="_blank" rel="noopener"><span><b>Private 14.04 proof coverage</b><small>MODDED WARFARE · 05 DEC 2026</small></span><i>↗</i></a>
+        <a class="source" href="https://scenegaming.com/en/firmware/ps4/14-04" target="_blank" rel="noopener"><span><b>14.04 public compatibility tracker</b><small>SCENEGAMING · CHECKED 03 DEC 2026</small></span><i>↗</i></a>
+        <a class="source" href="https://github.com/ufm42/wobkot" target="_blank" rel="noopener"><span><b>WobKot upstream repository</b><small>PUBLIC EXPLOIT SOURCE · UPSTREAM</small></span><i>↗</i></a>
+        <a class="source" href="https://webkitty.arabpixel.net/" target="_blank" rel="noopener"><span><b>WebKitty upstream host</b><small>PUBLIC HOST · CHECK FIRMWARE SUPPORT BEFORE USE</small></span><i>↗</i></a>
+      </section>
+    </main>
+
+    <footer><span>HU92PT™ · RESEARCH BUILD 0.1.0</span><span>NO PAYLOADS · NO TELEMETRY · NO FALSE SUCCESS</span></footer>
+  </div>
+  <script src="assets/app.js" defer></script>
+</body>
+</html>
